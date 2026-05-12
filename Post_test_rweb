@@ -1,1 +1,28 @@
+<?php
 
+use Illuminate\Support\Facades\Route;
+
+// Route 1: Mengembalikan string biasa
+Route::get('/welcome', function () {
+    return 'Muhammad Irsad 2300018319';
+});
+
+// Route 2: Mengembalikan string biasa
+Route::get('/about', function () {
+    return 'post test pertemuan 5';
+});
+
+// Route 3: Mengembalikan string biasa
+Route::get('/contact', function () {
+    return 'Hellow World';
+});
+
+// Route 4: Mengembalikan string dengan parameter (satu parameter)
+Route::get('/user/{name}', function ($name) {
+    return "Halo, $name! lagi belajar laravel";
+});
+
+// Route 5: Mengembalikan string dengan parameter (dua parameter)
+Route::get('/product/{category}/{id}', function ($category, $id) {
+    return "irsad sedang belajar jangan di ganggu";
+});
